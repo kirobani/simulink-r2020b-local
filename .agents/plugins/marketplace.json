@@ -1,0 +1,20 @@
+{
+  "name": "sl20-local",
+  "interface": {
+    "displayName": "Local Simulink Tools"
+  },
+  "plugins": [
+    {
+      "name": "simulink-r2020b",
+      "source": {
+        "source": "local",
+        "path": "./plugins/simulink-r2020b"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

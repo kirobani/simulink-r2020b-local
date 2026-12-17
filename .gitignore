@@ -1,0 +1,9 @@
+**/.mcp.json
+*.slx
+*.slxc
+*.mat
+*.sldd
+slprj/
+*.log
+__pycache__/
+*.asv

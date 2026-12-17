@@ -1,0 +1,12 @@
+{
+  "name": "simulink-r2020b",
+  "version": "1.0.0",
+  "description": "Local Simulink R2020b model inspection, isolated edits, checks and simulation.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Simulink R2020b Local",
+    "shortDescription": "Inspect, edit a copy, check and simulate with local MATLAB.",
+    "category": "Developer Tools"
+  }
+}
